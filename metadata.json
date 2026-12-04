@@ -1,0 +1,6 @@
+{
+  "name": "Smart Task Manager",
+  "description": "A modern productivity dashboard helping college students organize daily tasks, manage deadlines, track progress, and improve time management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
